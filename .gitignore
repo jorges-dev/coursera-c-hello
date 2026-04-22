@@ -1,0 +1,19 @@
+# Binários compilados (não versionar executáveis)
+hello
+
+# Arquivos objeto
+*.o
+*.obj
+
+# Arquivos de debug
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Arquivos temporários de editores
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
